@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>هدية لغزل ❤️</title>
+
+<style>
+
+body{
+background: linear-gradient(pink,white);
+text-align:center;
+font-family:Arial;
+overflow-x:hidden;
+}
+
+h1{
+margin-top:50px;
+font-size:40px;
+}
+
+.section{
+margin:120px;
+font-size:25px;
+}
+
+img{
+width:300px;
+border-radius:20px;
+box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+
+.heart{
+position:fixed;
+top:-10px;
+color:red;
+animation:fall 5s linear infinite;
+}
+
+@keyframes fall{
+0%{transform:translateY(-10px)}
+100%{transform:translateY(110vh)}
+}
+
+</style>
+
+<script>
+
+var password="ghazal";
+
+var user=prompt("اكتبي اسمك بالانجليزي يا حبيبتي ❤️");
+
+if(user!=password){
+
+alert("الباسورد غلط");
+
+document.write("ممنوع الدخول");
+
+}
+
+function timer(){
+
+var start=new Date("2024-01-01");
+
+setInterval(function(){
+
+var now=new Date();
+
+var diff=now-start;
+
+var days=Math.floor(diff/(1000*60*60*24));
+
+var hours=Math.floor(diff/(1000*60*60));
+
+document.getElementById("time").innerHTML=
+
+"عدى على معرفتنا ❤️<br>"+days+" يوم";
+
+},1000);
+
+}
+
+function hearts(){
+
+setInterval(function(){
+
+var heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.innerHTML="❤️";
+
+heart.style.fontSize=(20+Math.random()*30)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{heart.remove()},5000);
+
+},300);
+
+}
+
+</script>
+
+</head>
+
+<body onload="timer();hearts()">
+
+<h1>رسالة ليكي يا غزل ❤️</h1>
+
+<div class="section">
+
+يمكن الكلام ميكفيش يوصف قد ايه انتي مهمة في حياتي  
+بس كل اللي اقدر اقوله  
+ان وجودك خلّى الدنيا أجمل بكتير ❤️
+
+</div>
+
+<div class="section">
+
+🌹🌹🌹🌹🌹🌹🌹🌹
+
+</div>
+
+<div class="section">
+
+كل يوم بيعدي  
+بحس اني محظوظ اني عرفتك  
+وانك بقيتي جزء من حياتي ❤️
+
+</div>
+
+<div class="section">
+
+<p id="time"></p>
+
+</div>
+
+<div class="section">
+
+<img src="photo1.jpg">
+
+<p>أول صورة لينا ❤️</p>
+
+</div>
+
+<div class="section">
+
+<img src="photo2.jpg">
+
+<p>أجمل ذكرى بينا 💕</p>
+
+</div>
+
+<div class="section">
+
+<video width="300" controls>
+
+<source src="video.mp4">
+
+</video>
+
+<p>فيديو مميز لينا ❤️</p>
+
+</div>
+
+<div class="section">
+
+بحبك  
+وكل يوم بحبك أكتر من اللي قبله ❤️
+
+</div>
+
+</body>
+
+</html>
